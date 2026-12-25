@@ -23,17 +23,10 @@ I'm Makara!
 - **Gemini** – Exploring ideas and understanding concepts.
 - **Claude** – Reading, writing, and organizing information.
 - **Perplexity** – Researching topics and finding sources.
-
-## 🎯 My Goals
-
-- Improve my C programming skills.
-- Develop my telecom and networking knowledge.
-- Use AI responsibly and effectively.
-- Build projects that demonstrate my learning.
-
+  
 ## 📫 Contact
 
-- **Username** – @usmakara
+- **Username** – https://www.facebook.com/share/18qCYE4vgU/?mibextid=wwXIfr
 
 ---
 
